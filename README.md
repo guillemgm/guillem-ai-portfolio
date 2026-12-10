@@ -1,4 +1,4 @@
-# Guillem Garcia Marín — AI Portfolio
+# Guillem Garcia Marin — AI Portfolio
 
 A responsive, English-first portfolio website for Guillem Garcia Marín. It is a static site: no build step, framework, tracking scripts or server are required.
 
